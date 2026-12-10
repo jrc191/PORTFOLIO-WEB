@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2a2a35" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="t" x1="0" x2="1">
+      <stop offset="0" stop-color="#7f13ec"/><stop offset=".5" stop-color="#0bda73"/><stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="#0f0f12"/>
+  <rect width="800" height="400" fill="url(#g)" opacity=".5"/>
+  <g font-family="Space Mono, monospace" font-size="15">
+    <rect x="70" y="60" width="300" height="190" rx="8" fill="#16161a" stroke="#2a2a35"/>
+    <text x="90" y="92" fill="#0bda73">● relevo</text>
+    <text x="90" y="124" fill="#9ca3af">Práctica 2 · EDA</text>
+    <text x="90" y="150" fill="#6b7280">siguiente paso: limpieza</text>
+    <rect x="90" y="172" width="260" height="6" rx="3" fill="#2a2a35"/>
+    <rect x="90" y="172" width="170" height="6" rx="3" fill="url(#t)"/>
+    <text x="90" y="222" fill="#7f13ec">› análisis IA: completado</text>
+    <rect x="410" y="60" width="320" height="120" rx="8" fill="#16161a" stroke="#2a2a35"/>
+    <text x="430" y="92" fill="#fbbf24">● próxima clase</text>
+    <text x="430" y="124" fill="#9ca3af">Modelos de IA · 08:30</text>
+    <text x="430" y="150" fill="#6b7280">aula 2.1</text>
+    <rect x="410" y="200" width="320" height="120" rx="8" fill="#16161a" stroke="#2a2a35"/>
+    <text x="430" y="232" fill="#ef4444">● entregas</text>
+    <text x="430" y="264" fill="#9ca3af">3 tareas esta semana</text>
+    <text x="430" y="290" fill="#6b7280">memoria compartida entre IAs</text>
+  </g>
+</svg>
